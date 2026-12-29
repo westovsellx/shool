@@ -29,8 +29,8 @@ class ScheduleWidgetProvider : AppWidgetProvider() {
         const val ACTION_REFRESH = "com.drexuop.schoolwidget.REFRESH"
         private val fmt = DateTimeFormatter.ofPattern("HH:mm")
 
-        fun updateOne(context: Context, manager: AppWidgetManager, id: Int) {
-            val views = RemoteViews(context.packageName, R.layout.widget_schedule)
+        fun updateOne(context: Context, manager: AppWidgetManager, id: Int, layoutId: Int = R.layout.widget_schedule) {
+            val views = RemoteViews(context.packageName, layoutId)
             val dow = LocalDate.now().dayOfWeek.value
             if (dow !in 1..6) {
                 views.setTextViewText(R.id.day_title, "ВОСКРЕСЕНЬЕ")
