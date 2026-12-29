@@ -4,24 +4,28 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:gravity="center_vertical"
-    android:padding="10dp"
+    android:padding="11dp"
     android:background="@drawable/widget_bg">
     <TextView android:id="@+id/day_title" android:layout_width="match_parent"
         android:layout_height="wrap_content" android:text="ПОНЕДЕЛЬНИК"
-        android:textColor="#AFC5DF" android:textSize="9sp" android:textStyle="bold"
+        android:textColor="#C5D5F5" android:textSize="9sp" android:textStyle="bold"
+        android:fontFamily="sans-serif-medium" android:letterSpacing="0.10"
         android:maxLines="1"/>
     <TextView android:id="@+id/next_label" android:layout_width="match_parent"
-        android:layout_height="wrap_content" android:layout_marginTop="2dp"
-        android:text="СЛЕДУЮЩИЙ УРОК" android:textColor="#8CCBFF"
-        android:textSize="9sp" android:textStyle="bold" android:maxLines="1"/>
+        android:layout_height="wrap_content" android:layout_marginTop="3dp"
+        android:text="СЛЕДУЮЩИЙ УРОК" android:textColor="#9CCBFF"
+        android:textSize="9sp" android:textStyle="bold"
+        android:fontFamily="sans-serif-medium" android:letterSpacing="0.06"
+        android:maxLines="1"/>
     <TextView android:id="@+id/lesson_name" android:layout_width="match_parent"
-        android:layout_height="wrap_content" android:layout_marginTop="1dp"
+        android:layout_height="wrap_content" android:layout_marginTop="2dp"
         android:text="Математика" android:textColor="#FFFFFF"
-        android:textSize="15sp" android:textStyle="bold" android:maxLines="1"/>
+        android:textSize="16sp" android:textStyle="bold"
+        android:fontFamily="sans-serif-medium" android:maxLines="1"/>
     <TextView android:id="@+id/lesson_meta" android:layout_width="match_parent"
-        android:layout_height="wrap_content" android:layout_marginTop="1dp"
-        android:text="08:55–09:35 · Каб. 234" android:textColor="#B6C5D8"
-        android:textSize="10sp" android:maxLines="1"/>
+        android:layout_height="wrap_content" android:layout_marginTop="2dp"
+        android:text="08:55–09:35 · Каб. 234" android:textColor="#D0D9EB"
+        android:textSize="10sp" android:fontFamily="sans-serif" android:maxLines="1"/>
     <TextView android:id="@+id/lesson_count" android:layout_width="1dp"
         android:layout_height="1dp" android:visibility="gone" android:text=""/>
     <TextView android:id="@+id/secondary_line" android:layout_width="1dp"
