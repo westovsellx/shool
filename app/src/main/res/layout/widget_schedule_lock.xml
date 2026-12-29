@@ -1,0 +1,29 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_vertical"
+    android:padding="10dp"
+    android:background="@drawable/widget_bg">
+    <TextView android:id="@+id/day_title" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="ПОНЕДЕЛЬНИК"
+        android:textColor="#AFC5DF" android:textSize="9sp" android:textStyle="bold"
+        android:maxLines="1"/>
+    <TextView android:id="@+id/next_label" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="2dp"
+        android:text="СЛЕДУЮЩИЙ УРОК" android:textColor="#8CCBFF"
+        android:textSize="9sp" android:textStyle="bold" android:maxLines="1"/>
+    <TextView android:id="@+id/lesson_name" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="1dp"
+        android:text="Математика" android:textColor="#FFFFFF"
+        android:textSize="15sp" android:textStyle="bold" android:maxLines="1"/>
+    <TextView android:id="@+id/lesson_meta" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="1dp"
+        android:text="08:55–09:35 · Каб. 234" android:textColor="#B6C5D8"
+        android:textSize="10sp" android:maxLines="1"/>
+    <TextView android:id="@+id/lesson_count" android:layout_width="1dp"
+        android:layout_height="1dp" android:visibility="gone" android:text=""/>
+    <TextView android:id="@+id/secondary_line" android:layout_width="1dp"
+        android:layout_height="1dp" android:visibility="gone" android:text=""/>
+</LinearLayout>
