@@ -13,5 +13,12 @@
             </intent-filter>
             <meta-data android:name="android.appwidget.provider" android:resource="@xml/schedule_widget_info"/>
         </receiver>
+        <receiver android:name=".LockScreenWidgetProvider" android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+                <action android:name="com.drexuop.schoolwidget.REFRESH"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/schedule_widget_lock_info"/>
+        </receiver>
     </application>
 </manifest>
