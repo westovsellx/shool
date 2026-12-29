@@ -1,4 +1,5 @@
 <resources>
     <string name="app_name">Моё расписание</string>
     <string name="widget_description">Расписание уроков на сегодня и ближайший урок</string>
+    <string name="widget_lock_description">Компактное расписание для экрана блокировки через Samsung LockStar</string>
 </resources>
